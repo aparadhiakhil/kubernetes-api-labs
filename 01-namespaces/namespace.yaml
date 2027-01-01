@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: lab-dev
+  labels:
+    environment: development
+    managed-by: kubectl
+    project: devsecops-labs
+  annotations:
+    description: "Namespace created for Kubernetes API Learning"
