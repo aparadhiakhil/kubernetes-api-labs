@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata: 
+  name: nginx-rs
+  namespace: default
+  labels:
+    app: nginx
+    lab: replicaset
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nginx
+      lab: replicaset
+  template:
+    metadata:
+      labels:
+        app: nginx
+        lab: replicaset
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:stable-alpine
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "200m"
+              memory: "128Mi"
