@@ -1,58 +1,30 @@
-# ${TITLES[$i]}
+# Kubernetes API Labs
 
 ## Overview
 
-${DESCRIPTIONS[$i]}
+Hands-on Kubernetes API resource labs.
 
-## Objectives
+## Learning Objectives
 
-- Learn through practical, reproducible exercises.
-- Maintain resuable Configuration and automation.
-- Valiadate functionality, security, and resource usage.
-- Document troubleshooting and lessons learned.
-- CleanUP lab resources after completing exercises.
+- Understand the architecture.
+- Deploy and validate resources.
+- Troubleshoot configuration issues.
+- Monitor CPU and memory consumption.
+- Document findings.
+- Clean up resources after completing labs.
 
-# Learning Workflow
+## Environment
 
-1. Understand the architecture and prerequisites.
-2. Prepare the environment.
-3. Deploy or implement the exercise.
-4. Test and verify functionality.
-5. Troubleshoot and optimize.
-6. Document observations and results.
-7. Clean up resources safely.
-
-## Repository Status
-
-**Status:** Initial setup
-
-Exercises and implementation files will be added incrementally.
-
-## Lab Environment
-
-- Local Kubernetes: Kind
-- Container tooling: Docker
-- Kubernetes tooling: kubectl, Helm, Kustomize
-- Cloud target: Microsoft Azure AKS
+- Kubernetes: Kind
+- Container runtime: Docker
+- Tools: kubectl, Helm, Kustomize
+- Cloud: Microsoft Azure AKS
 - Source control: GitHub
 
-## Documentation Standards
+## Status
 
-Each lab should document:
-
-- Purpose and prerequisites
-- Architecture
-- Configuration files
-- Deployment commands
-- Validation steps
-- Troubleshooting
-- Resource consumption
-- Cleanup procedure
+Initial repository setup. Labs will be added incrementally.
 
 ## Security
 
-Do not commit credentials, tokens, private keys, kubeconfig files containing credentials, or Terraform state files containing secrets.
-
-## License
-
-For educational and personal learning purposes. No open-source license has been selected yet.
+Never commit credentials, tokens, private keys, or sensitive configuration.
