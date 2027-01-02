@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-services-lab
+  namespace: default
+  labels:
+    app: nginx-services-lab
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nginx-services-lab
+  template:
+    metadata:
+      labels:
+        app: nginx-services-lab
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:stable-alpine
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "200m"
+              memory: "128Mi"
+          readinessProbe:
+            httpGet:
+              port: 80
+              path: /
+            initialDelaySeconds: 3
+            periodSeconds: 5
